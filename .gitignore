@@ -1,0 +1,43 @@
+# Local interpreters and virtual environments
+/.tools/
+/.venv/
+/.venv.*/
+
+# Python bytecode, caches, and build outputs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.playwright-mcp/
+.coverage
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+
+# Project-local configuration, data cache, and logs
+/quantpilot.toml
+/data/cache/
+/data/preferences/
+/data/personal/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+/logs/
+/reports/local/
+
+# Local handoffs, correspondence, and review drafts
+/.handoff/
+/docs/HANDOFF_*.md
+/docs/REPLY_TO_*.md
+/docs/REVIEW_NOTES*.md
+/docs/*_REVIEW_DRAFT.md
+
+# Local secrets and workstation files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

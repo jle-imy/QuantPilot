@@ -1,0 +1,15 @@
+QuantPilot M4 local service evidence, 2026-11-13 Asia/Shanghai.
+Command: scripts/run-ui.ps1 -Port 8765
+Observed: Uvicorn server started on 127.0.0.1:8765
+Observed browser title: QuantPilot · 本地研究台
+Observed: three rendered Plotly figures, offline synthetic default.
+Browser HTTP resource log: 131 requests, all http://127.0.0.1:8765/; no external HTTP resource observed.
+Browser console: 0 errors, 0 warnings during interaction.
+Closed browser; Ctrl+C produced 'Stopping...' and exited the launcher session (exit 1).
+Windows asyncio emitted a connection-close callback traceback:
+  _ProactorBasePipeTransport._call_connection_lost(None)
+  self._sock.shutdown(socket.SHUT_RDWR)
+  ConnectionResetError: [WinError 10054] remote host forcibly closed an existing connection.
+No project Python processes remained in the subsequent process inventory.
+This is a known close-time diagnostic; no source/cache corruption or in-session UI error was observed.
+No claim is made that shutdown has a zero exit code or completely silent logs on Windows.

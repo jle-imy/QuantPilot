@@ -1,0 +1,94 @@
+{
+  "schema": "quantpilot.indicator-benchmark.v1",
+  "is_synthetic": true,
+  "started_at_utc": "2026-11-12T10:56:29.220095+00:00",
+  "finished_at_utc": "2026-11-12T10:56:31.437821+00:00",
+  "python": "3.11.18 (main, Oct 26 2026, 14:08:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "quantpilot_version": "0.1.0",
+  "method": {
+    "input": "Synthetic positive prices and spaced dates; no market data.",
+    "parameters": "MA20, EMA12 FIRST, MACD12/26/9 FIRST, Wilder RSI14.",
+    "scope": "API validation, input hash and result construction; no display/I/O.",
+    "measurement": "One perf_counter/tracemalloc run; input generation excluded.",
+    "memory": "Python traced peak per operation, not process RSS.",
+    "limit": "Single-machine baseline, no throughput/market-wide guarantee."
+  },
+  "cases": [
+    {
+      "rows": 100,
+      "single_indicator": {
+        "ma": {
+          "elapsed_seconds": 0.00512929999968037,
+          "peak_traced_bytes": 180594
+        },
+        "ema": {
+          "elapsed_seconds": 0.00617979999515228,
+          "peak_traced_bytes": 175652
+        },
+        "macd": {
+          "elapsed_seconds": 0.009195300008286722,
+          "peak_traced_bytes": 175660
+        },
+        "rsi": {
+          "elapsed_seconds": 0.00707910000346601,
+          "peak_traced_bytes": 175628
+        }
+      },
+      "combined": {
+        "elapsed_seconds": 0.009510000003501773,
+        "peak_traced_bytes": 176012
+      }
+    },
+    {
+      "rows": 1000,
+      "single_indicator": {
+        "ma": {
+          "elapsed_seconds": 0.06529139999474864,
+          "peak_traced_bytes": 1752524
+        },
+        "ema": {
+          "elapsed_seconds": 0.04681090000667609,
+          "peak_traced_bytes": 1752388
+        },
+        "macd": {
+          "elapsed_seconds": 0.06421429998590611,
+          "peak_traced_bytes": 1752396
+        },
+        "rsi": {
+          "elapsed_seconds": 0.06643439999606926,
+          "peak_traced_bytes": 1752364
+        }
+      },
+      "combined": {
+        "elapsed_seconds": 0.14845819999754895,
+        "peak_traced_bytes": 1752748
+      }
+    },
+    {
+      "rows": 5000,
+      "single_indicator": {
+        "ma": {
+          "elapsed_seconds": 0.3955296000058297,
+          "peak_traced_bytes": 6983543
+        },
+        "ema": {
+          "elapsed_seconds": 0.24458889999368694,
+          "peak_traced_bytes": 6990215
+        },
+        "macd": {
+          "elapsed_seconds": 0.26540119999845047,
+          "peak_traced_bytes": 6983543
+        },
+        "rsi": {
+          "elapsed_seconds": 0.2991908000112744,
+          "peak_traced_bytes": 6983511
+        }
+      },
+      "combined": {
+        "elapsed_seconds": 0.5559012000012444,
+        "peak_traced_bytes": 6983887
+      }
+    }
+  ]
+}

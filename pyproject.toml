@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantpilot"
+dynamic = ["version"]
+description = "A local quantitative research toolkit."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.12"
+dependencies = []
+
+[project.optional-dependencies]
+market = ["akshare==1.20.37"]
+ui = ["streamlit==1.67.0", "plotly==7.1.0"]
+ml = ["lightgbm==4.7.0"]
+dev = [
+    "build>=1.2,<2",
+    "mypy>=1.15,<2",
+    "pytest>=8.3,<9",
+    "ruff>=0.11,<1",
+]
+
+[project.scripts]
+quantpilot = "quantpilot.cli:main"
+quantpilot-ui = "quantpilot.ui.launcher:main"
+quantpilot-research = "quantpilot.research.cli:main"
+quantpilot-backtest = "quantpilot.backtest.cli:main"
+quantpilot-information = "quantpilot.information.cli:main"
+quantpilot-fusion = "quantpilot.fusion.cli:main"
+quantpilot-governance = "quantpilot.governance.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"quantpilot.ui" = ["601398-synthetic.csv"]
+
+[tool.setuptools.dynamic]
+version = { attr = "quantpilot.__version__" }
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = [".tools", ".venv.pre-m0-py310"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--strict-config", "--strict-markers"]

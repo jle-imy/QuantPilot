@@ -1,0 +1,56 @@
+{
+  "effective_agents": {
+    "enabled": true,
+    "max_concurrent_threads_per_session": 3,
+    "max_depth": null,
+    "default_subagent_model": "gpt-6.1-sol",
+    "default_subagent_reasoning_effort": "medium",
+    "job_max_runtime_seconds": null,
+    "interrupt_message": null
+  },
+  "agent_origins": {
+    "agents.enabled": {
+      "name": {
+        "type": "project",
+        "dotCodexFolder": ".\\.codex"
+      },
+      "version": "sha256:080c829855ec550bc0f2122480ab5a565d3911f5e37e0214f96b3694ba73f637"
+    },
+    "agents.default_subagent_reasoning_effort": {
+      "name": {
+        "type": "project",
+        "dotCodexFolder": ".\\.codex"
+      },
+      "version": "sha256:080c829855ec550bc0f2122480ab5a565d3911f5e37e0214f96b3694ba73f637"
+    },
+    "agents.max_concurrent_threads_per_session": {
+      "name": {
+        "type": "project",
+        "dotCodexFolder": ".\\.codex"
+      },
+      "version": "sha256:080c829855ec550bc0f2122480ab5a565d3911f5e37e0214f96b3694ba73f637"
+    },
+    "agents.default_subagent_model": {
+      "name": {
+        "type": "project",
+        "dotCodexFolder": ".\\.codex"
+      },
+      "version": "sha256:080c829855ec550bc0f2122480ab5a565d3911f5e37e0214f96b3694ba73f637"
+    }
+  },
+  "project_layers": [
+    {
+      "name": {
+        "type": "project",
+        "dotCodexFolder": ".\\.codex"
+      },
+      "disabledReason": null,
+      "agents": {
+        "enabled": true,
+        "max_concurrent_threads_per_session": 3,
+        "default_subagent_model": "gpt-6.1-sol",
+        "default_subagent_reasoning_effort": "medium"
+      }
+    }
+  ]
+}

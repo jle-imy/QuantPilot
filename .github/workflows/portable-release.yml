@@ -1,0 +1,202 @@
+name: Portable Windows Release
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portable-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  portable-win64:
+    name: Build Windows x64 Portable ZIP
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up standalone CPython 3.11 x64
+        id: setup-python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          architecture: "x64"
+          cache: pip
+          cache-dependency-path: requirements-*.lock
+
+      - name: Prepare build virtual environment and locked UI wheelhouse
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          if ($LASTEXITCODE -ne 0) { throw 'Could not create build environment.' }
+          & .\.venv\Scripts\python.exe -m pip install --require-hashes -r requirements-dev.lock
+          if ($LASTEXITCODE -ne 0) { throw 'Could not install locked build tools.' }
+          & .\.venv\Scripts\python.exe -m pip download --require-hashes --only-binary=:all: -r requirements-ui.lock -d .tools/m4-wheelhouse
+
+      - name: Build and verify portable archive
+        env:
+          HOSTED_PYTHON_ROOT: ${{ steps.setup-python.outputs.python-path }}
+        shell: pwsh
+        run: |
+          $runtimeDir = Split-Path -Parent $env:HOSTED_PYTHON_ROOT
+          & .\scripts\build-portable.ps1 `
+            -PythonRuntimeDir $runtimeDir `
+            -WheelhouseDir .tools/m4-wheelhouse `
+            -OutputDir dist/portable
+          if (!$?) { throw 'Portable archive build failed.' }
+
+      - name: Verify and serve relocated portable archive
+        shell: pwsh
+        run: |
+          $files = @(Get-ChildItem -LiteralPath dist/portable -File)
+          $zip = @($files | Where-Object Name -Like '*-portable.zip')
+          if ($files.Count -ne 2 -or $zip.Count -ne 1) { throw 'Expected one ZIP and its SHA-256 sidecar.' }
+          $zip = $zip[0]
+          $checksum = (Get-FileHash -LiteralPath $zip.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ((Get-Content -LiteralPath "$($zip.FullName).sha256" -Raw).TrimEnd() -cne "$checksum  $($zip.Name)") {
+            throw 'Portable SHA-256 sidecar does not match the ZIP.'
+          }
+          $extractRoot = Join-Path $env:RUNNER_TEMP 'portable-smoke 中文 [空 格] & !'
+          Expand-Archive -LiteralPath $zip.FullName -DestinationPath $extractRoot
+          $bundle = Join-Path $extractRoot ($zip.Name -replace '-portable\.zip$', '')
+          $portablePy = Join-Path $bundle 'runtime\python.exe'
+          $probe = Join-Path $env:RUNNER_TEMP 'verify-relocated.py'
+          @'
+          from pathlib import Path
+          from urllib.request import ProxyHandler, build_opener
+          import os
+          import socket
+          import subprocess
+          import sys
+          import time
+
+          import quantpilot
+
+          runtime = Path(sys.executable).resolve().parent
+          assert Path(quantpilot.__file__).resolve().is_relative_to(runtime)
+          assert all(Path(entry).resolve().is_relative_to(runtime) for entry in sys.path)
+          with socket.socket() as sock:
+              sock.bind(("127.0.0.1", 0))
+              port = sock.getsockname()[1]
+          system = Path(os.environ["SystemRoot"]) / "System32"
+          cmd = [
+              str(system / "WindowsPowerShell" / "v1.0" / "powershell.exe"),
+              "-NoProfile", "-ExecutionPolicy", "Bypass", "-File",
+              str(runtime.parent / "scripts" / "run-ui.ps1"), "-Port", str(port),
+          ]
+          client = build_opener(ProxyHandler({}))
+          url = f"http://127.0.0.1:{port}/_stcore/health"
+          with subprocess.Popen(cmd, creationflags=subprocess.CREATE_NO_WINDOW) as child:
+              try:
+                  for _ in range(120):
+                      if child.poll() is not None:
+                          raise RuntimeError(f"Portable Streamlit exited with {child.returncode}")
+                      try:
+                          with client.open(url, timeout=1) as response:
+                              if response.read().strip() == b"ok" and child.poll() is None:
+                                  break
+                      except OSError:
+                          time.sleep(0.25)
+                  else:
+                      raise RuntimeError("Portable Streamlit did not become healthy")
+              finally:
+                  if child.poll() is None:
+                      subprocess.run(
+                          [str(system / "taskkill.exe"), "/PID", str(child.pid), "/T", "/F"],
+                          check=True, stdout=subprocess.DEVNULL,
+                      )
+                  child.wait(timeout=10)
+          '@ | Set-Content -LiteralPath $probe -Encoding utf8
+          $env:PYTHONHOME = Join-Path $env:RUNNER_TEMP 'missing-python-home'
+          $env:PYTHONPATH = $env:GITHUB_WORKSPACE
+          $env:QUANTPILOT_PUBLIC_DEMO = '1'
+          Push-Location -LiteralPath $extractRoot
+          try {
+            & $portablePy -B $probe
+            if ($LASTEXITCODE -ne 0) { throw 'Relocated portable runtime smoke test failed.' }
+          } finally {
+            Pop-Location
+          }
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: quantpilot-win64-portable
+          path: |
+            dist/portable/*.zip
+            dist/portable/*.sha256
+          if-no-files-found: error
+
+  attach-release:
+    name: Publish Windows x64 Portable ZIP
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: portable-win64
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download verified artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: quantpilot-win64-portable
+          path: dist/portable
+
+      - name: Attach portable archive to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        shell: pwsh
+        run: |
+          $version = $env:RELEASE_TAG.Substring(1)
+          if ($version -cnotmatch '^[0-9][0-9A-Za-z.+!]*$') { throw 'Unexpected release tag format.' }
+          $zipName = "QuantPilot-$version-win64-portable.zip"
+          $files = @(Get-ChildItem -LiteralPath dist/portable -File)
+          if ($files.Count -ne 2 -or $zipName -cnotin $files.Name -or "$zipName.sha256" -cnotin $files.Name) {
+            throw 'Release tag version must match the verified archive and SHA-256 sidecar.'
+          }
+          $archive = $files | Where-Object Name -CEQ $zipName
+          $checksum = (Get-FileHash -LiteralPath $archive.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ((Get-Content -LiteralPath "$($archive.FullName).sha256" -Raw).TrimEnd() -cne "$checksum  $zipName") {
+            throw 'Downloaded release ZIP does not match the SHA-256 sidecar.'
+          }
+
+          $marker = '<!-- quantpilot-portable-workflow-draft -->'
+          $json = gh release view $env:RELEASE_TAG --json assets,body,isDraft 2>$null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create $env:RELEASE_TAG --verify-tag --draft --generate-notes --notes $marker
+            if ($LASTEXITCODE -ne 0) { throw 'Could not create a verified draft release.' }
+            $release = @{isDraft = $true; body = $marker; assets = @()}
+          } else {
+            $release = $json | ConvertFrom-Json
+          }
+
+          $missing = @()
+          foreach ($file in $files) {
+            if ($file.Name -cnotin $release.assets.name) {
+              $missing += $file.FullName
+              continue
+            }
+            $existing = Join-Path $env:RUNNER_TEMP $file.Name
+            gh release download $env:RELEASE_TAG --pattern $file.Name --output $existing
+            if ($LASTEXITCODE -ne 0) { throw "Could not verify existing release asset $($file.Name)." }
+            if ((Get-FileHash -LiteralPath $existing).Hash -cne (Get-FileHash -LiteralPath $file.FullName).Hash) {
+              throw "Existing release asset $($file.Name) differs from the verified artifact."
+            }
+          }
+          if ($missing.Count -gt 0) {
+            gh release upload $env:RELEASE_TAG @missing
+            if ($LASTEXITCODE -ne 0) { throw 'Could not upload the missing portable assets.' }
+          }
+          if ($release.isDraft -and ([string]$release.body).Contains($marker)) {
+            gh release edit $env:RELEASE_TAG --draft=false
+            if ($LASTEXITCODE -ne 0) { throw 'Could not publish the verified draft release.' }
+          }

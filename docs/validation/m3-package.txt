@@ -1,0 +1,333 @@
+* Getting build dependencies for sdist...
+running egg_info
+writing src\quantpilot.egg-info\PKG-INFO
+writing dependency_links to src\quantpilot.egg-info\dependency_links.txt
+writing entry points to src\quantpilot.egg-info\entry_points.txt
+writing requirements to src\quantpilot.egg-info\requires.txt
+writing top-level names to src\quantpilot.egg-info\top_level.txt
+reading manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+writing manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+* Building sdist...
+running sdist
+running egg_info
+writing src\quantpilot.egg-info\PKG-INFO
+writing dependency_links to src\quantpilot.egg-info\dependency_links.txt
+writing entry points to src\quantpilot.egg-info\entry_points.txt
+writing requirements to src\quantpilot.egg-info\requires.txt
+writing top-level names to src\quantpilot.egg-info\top_level.txt
+reading manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+writing manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+running check
+creating quantpilot-0.1.0
+creating quantpilot-0.1.0\docs
+creating quantpilot-0.1.0\docs\validation
+creating quantpilot-0.1.0\scripts
+creating quantpilot-0.1.0\src\quantpilot
+creating quantpilot-0.1.0\src\quantpilot.egg-info
+creating quantpilot-0.1.0\src\quantpilot\data
+creating quantpilot-0.1.0\src\quantpilot\data\cache
+creating quantpilot-0.1.0\src\quantpilot\data\providers
+creating quantpilot-0.1.0\src\quantpilot\indicators
+creating quantpilot-0.1.0\tests
+creating quantpilot-0.1.0\tests\fixtures\akshare_daily
+copying files to quantpilot-0.1.0...
+copying AGENTS.md -> quantpilot-0.1.0
+copying MANIFEST.in -> quantpilot-0.1.0
+copying README.md -> quantpilot-0.1.0
+copying pyproject.toml -> quantpilot-0.1.0
+copying quantpilot.example.toml -> quantpilot-0.1.0
+copying requirements-dev.lock -> quantpilot-0.1.0
+copying requirements-market.lock -> quantpilot-0.1.0
+copying docs\ARCHITECTURE.md -> quantpilot-0.1.0\docs
+copying docs\CACHE_FORMAT.md -> quantpilot-0.1.0\docs
+copying docs\CODEX_CONFIG.md -> quantpilot-0.1.0\docs
+copying docs\DATA_CONTRACT.md -> quantpilot-0.1.0\docs
+copying docs\DECISIONS.md -> quantpilot-0.1.0\docs
+copying docs\DEVLOG.md -> quantpilot-0.1.0\docs
+copying docs\ENVIRONMENT.md -> quantpilot-0.1.0\docs
+copying docs\INDICATOR_SPEC.md -> quantpilot-0.1.0\docs
+copying docs\M0_REPORT.md -> quantpilot-0.1.0\docs
+copying docs\M1_DATA_SOURCE.md -> quantpilot-0.1.0\docs
+copying docs\M1_REPORT.md -> quantpilot-0.1.0\docs
+copying docs\M2_DATA_USE.md -> quantpilot-0.1.0\docs
+copying docs\M2_REPORT.md -> quantpilot-0.1.0\docs
+copying docs\M3_MATH_REFERENCE.md -> quantpilot-0.1.0\docs
+copying docs\M3_REPORT.md -> quantpilot-0.1.0\docs
+copying docs\NEXT_STEPS.md -> quantpilot-0.1.0\docs
+copying docs\ROADMAP.md -> quantpilot-0.1.0\docs
+copying docs\validation\checks.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\codex-config.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m1-artifacts.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m1-checks.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m1-live-smoke.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m1-package.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m2-artifacts.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m2-baseline.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m2-benchmark.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m2-checks.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m2-package.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m2-small-cache-benchmark.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m3-baseline.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m3-benchmark.json -> quantpilot-0.1.0\docs\validation
+copying docs\validation\m3-checks.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\package-check.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\resume-0800-checks.txt -> quantpilot-0.1.0\docs\validation
+copying docs\validation\resume-0800-package-check.txt -> quantpilot-0.1.0\docs\validation
+copying scripts\benchmark_cache.py -> quantpilot-0.1.0\scripts
+copying scripts\benchmark_indicators.py -> quantpilot-0.1.0\scripts
+copying scripts\check-package.ps1 -> quantpilot-0.1.0\scripts
+copying scripts\check.ps1 -> quantpilot-0.1.0\scripts
+copying scripts\smoke_market.py -> quantpilot-0.1.0\scripts
+copying src\quantpilot\__init__.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\__main__.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\cache_cli.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\cli.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\config.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\environment.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\errors.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\indicator_cli.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\indicator_service.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\logging.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\paths.py -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot\py.typed -> quantpilot-0.1.0\src\quantpilot
+copying src\quantpilot.egg-info\PKG-INFO -> quantpilot-0.1.0\src\quantpilot.egg-info
+copying src\quantpilot.egg-info\SOURCES.txt -> quantpilot-0.1.0\src\quantpilot.egg-info
+copying src\quantpilot.egg-info\dependency_links.txt -> quantpilot-0.1.0\src\quantpilot.egg-info
+copying src\quantpilot.egg-info\entry_points.txt -> quantpilot-0.1.0\src\quantpilot.egg-info
+copying src\quantpilot.egg-info\requires.txt -> quantpilot-0.1.0\src\quantpilot.egg-info
+copying src\quantpilot.egg-info\top_level.txt -> quantpilot-0.1.0\src\quantpilot.egg-info
+copying src\quantpilot\data\__init__.py -> quantpilot-0.1.0\src\quantpilot\data
+copying src\quantpilot\data\contracts.py -> quantpilot-0.1.0\src\quantpilot\data
+copying src\quantpilot\data\quality.py -> quantpilot-0.1.0\src\quantpilot\data
+copying src\quantpilot\data\serialization.py -> quantpilot-0.1.0\src\quantpilot\data
+copying src\quantpilot\data\synthetic.py -> quantpilot-0.1.0\src\quantpilot\data
+copying src\quantpilot\data\cache\__init__.py -> quantpilot-0.1.0\src\quantpilot\data\cache
+copying src\quantpilot\data\cache\bindings.py -> quantpilot-0.1.0\src\quantpilot\data\cache
+copying src\quantpilot\data\cache\codec.py -> quantpilot-0.1.0\src\quantpilot\data\cache
+copying src\quantpilot\data\cache\models.py -> quantpilot-0.1.0\src\quantpilot\data\cache
+copying src\quantpilot\data\cache\service.py -> quantpilot-0.1.0\src\quantpilot\data\cache
+copying src\quantpilot\data\cache\store.py -> quantpilot-0.1.0\src\quantpilot\data\cache
+copying src\quantpilot\data\providers\__init__.py -> quantpilot-0.1.0\src\quantpilot\data\providers
+copying src\quantpilot\data\providers\_akshare_worker.py -> quantpilot-0.1.0\src\quantpilot\data\providers
+copying src\quantpilot\data\providers\akshare.py -> quantpilot-0.1.0\src\quantpilot\data\providers
+copying src\quantpilot\indicators\__init__.py -> quantpilot-0.1.0\src\quantpilot\indicators
+copying src\quantpilot\indicators\algorithms.py -> quantpilot-0.1.0\src\quantpilot\indicators
+copying src\quantpilot\indicators\contracts.py -> quantpilot-0.1.0\src\quantpilot\indicators
+copying src\quantpilot\indicators\engine.py -> quantpilot-0.1.0\src\quantpilot\indicators
+copying src\quantpilot\indicators\precision.py -> quantpilot-0.1.0\src\quantpilot\indicators
+copying src\quantpilot\indicators\serialization.py -> quantpilot-0.1.0\src\quantpilot\indicators
+copying tests\test_akshare_normalization.py -> quantpilot-0.1.0\tests
+copying tests\test_akshare_provider.py -> quantpilot-0.1.0\tests
+copying tests\test_cache_cli.py -> quantpilot-0.1.0\tests
+copying tests\test_cache_identity.py -> quantpilot-0.1.0\tests
+copying tests\test_cache_safety.py -> quantpilot-0.1.0\tests
+copying tests\test_cache_service.py -> quantpilot-0.1.0\tests
+copying tests\test_cache_store.py -> quantpilot-0.1.0\tests
+copying tests\test_cli.py -> quantpilot-0.1.0\tests
+copying tests\test_config.py -> quantpilot-0.1.0\tests
+copying tests\test_data_contracts.py -> quantpilot-0.1.0\tests
+copying tests\test_data_quality.py -> quantpilot-0.1.0\tests
+copying tests\test_indicator_algorithms.py -> quantpilot-0.1.0\tests
+copying tests\test_indicator_cli.py -> quantpilot-0.1.0\tests
+copying tests\test_indicator_contracts.py -> quantpilot-0.1.0\tests
+copying tests\test_indicator_reference.py -> quantpilot-0.1.0\tests
+copying tests\test_logging.py -> quantpilot-0.1.0\tests
+copying tests\test_market_cli.py -> quantpilot-0.1.0\tests
+copying tests\test_market_smoke.py -> quantpilot-0.1.0\tests
+copying tests\test_path_boundaries.py -> quantpilot-0.1.0\tests
+copying tests\fixtures\akshare_daily\README.md -> quantpilot-0.1.0\tests\fixtures\akshare_daily
+copying tests\fixtures\akshare_daily\synthetic_unadjusted.json -> quantpilot-0.1.0\tests\fixtures\akshare_daily
+Writing quantpilot-0.1.0\setup.cfg
+Creating tar archive
+removing 'quantpilot-0.1.0' (and everything under it)
+* Building wheel from sdist
+* Getting build dependencies for wheel...
+running egg_info
+writing src\quantpilot.egg-info\PKG-INFO
+writing dependency_links to src\quantpilot.egg-info\dependency_links.txt
+writing entry points to src\quantpilot.egg-info\entry_points.txt
+writing requirements to src\quantpilot.egg-info\requires.txt
+writing top-level names to src\quantpilot.egg-info\top_level.txt
+reading manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+writing manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build\lib\quantpilot
+copying src\quantpilot\cache_cli.py -> build\lib\quantpilot
+copying src\quantpilot\cli.py -> build\lib\quantpilot
+copying src\quantpilot\config.py -> build\lib\quantpilot
+copying src\quantpilot\environment.py -> build\lib\quantpilot
+copying src\quantpilot\errors.py -> build\lib\quantpilot
+copying src\quantpilot\indicator_cli.py -> build\lib\quantpilot
+copying src\quantpilot\indicator_service.py -> build\lib\quantpilot
+copying src\quantpilot\logging.py -> build\lib\quantpilot
+copying src\quantpilot\paths.py -> build\lib\quantpilot
+copying src\quantpilot\__init__.py -> build\lib\quantpilot
+copying src\quantpilot\__main__.py -> build\lib\quantpilot
+creating build\lib\quantpilot\data
+copying src\quantpilot\data\contracts.py -> build\lib\quantpilot\data
+copying src\quantpilot\data\quality.py -> build\lib\quantpilot\data
+copying src\quantpilot\data\serialization.py -> build\lib\quantpilot\data
+copying src\quantpilot\data\synthetic.py -> build\lib\quantpilot\data
+copying src\quantpilot\data\__init__.py -> build\lib\quantpilot\data
+creating build\lib\quantpilot\indicators
+copying src\quantpilot\indicators\algorithms.py -> build\lib\quantpilot\indicators
+copying src\quantpilot\indicators\contracts.py -> build\lib\quantpilot\indicators
+copying src\quantpilot\indicators\engine.py -> build\lib\quantpilot\indicators
+copying src\quantpilot\indicators\precision.py -> build\lib\quantpilot\indicators
+copying src\quantpilot\indicators\serialization.py -> build\lib\quantpilot\indicators
+copying src\quantpilot\indicators\__init__.py -> build\lib\quantpilot\indicators
+creating build\lib\quantpilot\data\cache
+copying src\quantpilot\data\cache\bindings.py -> build\lib\quantpilot\data\cache
+copying src\quantpilot\data\cache\codec.py -> build\lib\quantpilot\data\cache
+copying src\quantpilot\data\cache\models.py -> build\lib\quantpilot\data\cache
+copying src\quantpilot\data\cache\service.py -> build\lib\quantpilot\data\cache
+copying src\quantpilot\data\cache\store.py -> build\lib\quantpilot\data\cache
+copying src\quantpilot\data\cache\__init__.py -> build\lib\quantpilot\data\cache
+creating build\lib\quantpilot\data\providers
+copying src\quantpilot\data\providers\akshare.py -> build\lib\quantpilot\data\providers
+copying src\quantpilot\data\providers\_akshare_worker.py -> build\lib\quantpilot\data\providers
+copying src\quantpilot\data\providers\__init__.py -> build\lib\quantpilot\data\providers
+running egg_info
+writing src\quantpilot.egg-info\PKG-INFO
+writing dependency_links to src\quantpilot.egg-info\dependency_links.txt
+writing entry points to src\quantpilot.egg-info\entry_points.txt
+writing requirements to src\quantpilot.egg-info\requires.txt
+writing top-level names to src\quantpilot.egg-info\top_level.txt
+reading manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+writing manifest file 'src\quantpilot.egg-info\SOURCES.txt'
+copying src\quantpilot\py.typed -> build\lib\quantpilot
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\quantpilot
+copying build\lib\quantpilot\cache_cli.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\cli.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\config.py -> build\bdist.win-amd64\wheel\.\quantpilot
+creating build\bdist.win-amd64\wheel\quantpilot\data
+creating build\bdist.win-amd64\wheel\quantpilot\data\cache
+copying build\lib\quantpilot\data\cache\bindings.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\cache
+copying build\lib\quantpilot\data\cache\codec.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\cache
+copying build\lib\quantpilot\data\cache\models.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\cache
+copying build\lib\quantpilot\data\cache\service.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\cache
+copying build\lib\quantpilot\data\cache\store.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\cache
+copying build\lib\quantpilot\data\cache\__init__.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\cache
+copying build\lib\quantpilot\data\contracts.py -> build\bdist.win-amd64\wheel\.\quantpilot\data
+creating build\bdist.win-amd64\wheel\quantpilot\data\providers
+copying build\lib\quantpilot\data\providers\akshare.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\providers
+copying build\lib\quantpilot\data\providers\_akshare_worker.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\providers
+copying build\lib\quantpilot\data\providers\__init__.py -> build\bdist.win-amd64\wheel\.\quantpilot\data\providers
+copying build\lib\quantpilot\data\quality.py -> build\bdist.win-amd64\wheel\.\quantpilot\data
+copying build\lib\quantpilot\data\serialization.py -> build\bdist.win-amd64\wheel\.\quantpilot\data
+copying build\lib\quantpilot\data\synthetic.py -> build\bdist.win-amd64\wheel\.\quantpilot\data
+copying build\lib\quantpilot\data\__init__.py -> build\bdist.win-amd64\wheel\.\quantpilot\data
+copying build\lib\quantpilot\environment.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\errors.py -> build\bdist.win-amd64\wheel\.\quantpilot
+creating build\bdist.win-amd64\wheel\quantpilot\indicators
+copying build\lib\quantpilot\indicators\algorithms.py -> build\bdist.win-amd64\wheel\.\quantpilot\indicators
+copying build\lib\quantpilot\indicators\contracts.py -> build\bdist.win-amd64\wheel\.\quantpilot\indicators
+copying build\lib\quantpilot\indicators\engine.py -> build\bdist.win-amd64\wheel\.\quantpilot\indicators
+copying build\lib\quantpilot\indicators\precision.py -> build\bdist.win-amd64\wheel\.\quantpilot\indicators
+copying build\lib\quantpilot\indicators\serialization.py -> build\bdist.win-amd64\wheel\.\quantpilot\indicators
+copying build\lib\quantpilot\indicators\__init__.py -> build\bdist.win-amd64\wheel\.\quantpilot\indicators
+copying build\lib\quantpilot\indicator_cli.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\indicator_service.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\logging.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\paths.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\py.typed -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\__init__.py -> build\bdist.win-amd64\wheel\.\quantpilot
+copying build\lib\quantpilot\__main__.py -> build\bdist.win-amd64\wheel\.\quantpilot
+running install_egg_info
+Copying src\quantpilot.egg-info to build\bdist.win-amd64\wheel\.\quantpilot-0.1.0-py3.11.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\quantpilot-0.1.0.dist-info\WHEEL
+creating '.\\.tools\\package-check-5b9e315ed8d445509377a7e37a8e962a\\dist\\.tmp-gmfdbumk\\quantpilot-0.1.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'quantpilot/__init__.py'
+adding 'quantpilot/__main__.py'
+adding 'quantpilot/cache_cli.py'
+adding 'quantpilot/cli.py'
+adding 'quantpilot/config.py'
+adding 'quantpilot/environment.py'
+adding 'quantpilot/errors.py'
+adding 'quantpilot/indicator_cli.py'
+adding 'quantpilot/indicator_service.py'
+adding 'quantpilot/logging.py'
+adding 'quantpilot/paths.py'
+adding 'quantpilot/py.typed'
+adding 'quantpilot/data/__init__.py'
+adding 'quantpilot/data/contracts.py'
+adding 'quantpilot/data/quality.py'
+adding 'quantpilot/data/serialization.py'
+adding 'quantpilot/data/synthetic.py'
+adding 'quantpilot/data/cache/__init__.py'
+adding 'quantpilot/data/cache/bindings.py'
+adding 'quantpilot/data/cache/codec.py'
+adding 'quantpilot/data/cache/models.py'
+adding 'quantpilot/data/cache/service.py'
+adding 'quantpilot/data/cache/store.py'
+adding 'quantpilot/data/providers/__init__.py'
+adding 'quantpilot/data/providers/_akshare_worker.py'
+adding 'quantpilot/data/providers/akshare.py'
+adding 'quantpilot/indicators/__init__.py'
+adding 'quantpilot/indicators/algorithms.py'
+adding 'quantpilot/indicators/contracts.py'
+adding 'quantpilot/indicators/engine.py'
+adding 'quantpilot/indicators/precision.py'
+adding 'quantpilot/indicators/serialization.py'
+adding 'quantpilot-0.1.0.dist-info/METADATA'
+adding 'quantpilot-0.1.0.dist-info/WHEEL'
+adding 'quantpilot-0.1.0.dist-info/entry_points.txt'
+adding 'quantpilot-0.1.0.dist-info/top_level.txt'
+adding 'quantpilot-0.1.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Successfully built quantpilot-0.1.0.tar.gz and quantpilot-0.1.0-py3-none-any.whl
+Verified source distribution includes reproducible checks, locks and synthetic fixtures.
+Processing .\dist\quantpilot-0.1.0-py3-none-any.whl
+Installing collected packages: quantpilot
+Successfully installed quantpilot-0.1.0
+Installed QuantPilot 0.1.0 from .\.tools\package-check-5b9e315ed8d445509377a7e37a8e962a\venv\Lib\site-packages\quantpilot\__init__.py
+Verified py.typed, 3 synthetic bars, and both CLI entry points.
+Verified lazy provider import and isolated worker missing-dependency failure.
+Verified synthetic cache publication and offline replay through API and both installed CLIs.
+Verified pure indicators, cache provenance bridge and both installed indicator CLI entries.
+Looking in links: .\.tools\m1-wheelhouse
+Processing .\.tools\m1-wheelhouse\akshare-1.20.37-py3-none-any.whl (from -r .\requirements-market.lock (line 5))
+Processing .\.tools\m1-wheelhouse\beautifulsoup4-4.15.0-py3-none-any.whl (from -r .\requirements-market.lock (line 6))
+Processing .\.tools\m1-wheelhouse\certifi-2026.10.23-py3-none-any.whl (from -r .\requirements-market.lock (line 7))
+Processing .\.tools\m1-wheelhouse\cffi-2.1.1-cp311-cp311-win_amd64.whl (from -r .\requirements-market.lock (line 8))
+Processing .\.tools\m1-wheelhouse\charset_normalizer-3.5.2-cp311-cp311-win_amd64.whl (from -r .\requirements-market.lock (line 9))
+Processing .\.tools\m1-wheelhouse\colorama-0.4.6-py2.py3-none-any.whl (from -r .\requirements-market.lock (line 10))
+Processing .\.tools\m1-wheelhouse\curl_cffi-0.17.0-cp310-abi3-win_amd64.whl (from -r .\requirements-market.lock (line 11))
+Processing .\.tools\m1-wheelhouse\et_xmlfile-2.0.0-py3-none-any.whl (from -r .\requirements-market.lock (line 12))
+Processing .\.tools\m1-wheelhouse\html5lib-1.1-py2.py3-none-any.whl (from -r .\requirements-market.lock (line 13))
+Processing .\.tools\m1-wheelhouse\idna-3.20-py3-none-any.whl (from -r .\requirements-market.lock (line 14))
+Processing .\.tools\m1-wheelhouse\lxml-6.1.3-cp311-cp311-win_amd64.whl (from -r .\requirements-market.lock (line 15))
+Processing .\.tools\m1-wheelhouse\mini_racer-0.14.1-py3-none-win_amd64.whl (from -r .\requirements-market.lock (line 16))
+Processing .\.tools\m1-wheelhouse\numpy-2.4.6-cp311-cp311-win_amd64.whl (from -r .\requirements-market.lock (line 17))
+Processing .\.tools\m1-wheelhouse\openpyxl-3.1.5-py2.py3-none-any.whl (from -r .\requirements-market.lock (line 18))
+Processing .\.tools\m1-wheelhouse\pandas-3.1.1-cp311-cp311-win_amd64.whl (from -r .\requirements-market.lock (line 19))
+Processing .\.tools\m1-wheelhouse\pycparser-3.12-py3-none-any.whl (from -r .\requirements-market.lock (line 20))
+Processing .\.tools\m1-wheelhouse\python_dateutil-4.0.0-py3-none-any.whl (from -r .\requirements-market.lock (line 21))
+Processing .\.tools\m1-wheelhouse\requests-2.34.2-py3-none-any.whl (from -r .\requirements-market.lock (line 22))
+Processing .\.tools\m1-wheelhouse\six-1.17.0-py2.py3-none-any.whl (from -r .\requirements-market.lock (line 23))
+Processing .\.tools\m1-wheelhouse\soupsieve-4.1-py3-none-any.whl (from -r .\requirements-market.lock (line 24))
+Processing .\.tools\m1-wheelhouse\tqdm-4.70.1-py3-none-any.whl (from -r .\requirements-market.lock (line 25))
+Processing .\.tools\m1-wheelhouse\typing_extensions-4.16.0-py3-none-any.whl (from -r .\requirements-market.lock (line 26))
+Processing .\.tools\m1-wheelhouse\tzdata-2026.6-py2.py3-none-any.whl (from -r .\requirements-market.lock (line 27))
+Processing .\.tools\m1-wheelhouse\urllib3-2.8.0-py3-none-any.whl (from -r .\requirements-market.lock (line 28))
+Processing .\.tools\m1-wheelhouse\webencodings-0.6.1-py3-none-any.whl (from -r .\requirements-market.lock (line 29))
+Processing .\.tools\m1-wheelhouse\xlrd-2.0.2-py2.py3-none-any.whl (from -r .\requirements-market.lock (line 30))
+Installing collected packages: xlrd, webencodings, urllib3, tzdata, typing-extensions, soupsieve, six, pycparser, numpy, mini-racer, lxml, idna, et-xmlfile, colorama, charset-normalizer, certifi, tqdm, requests, python-dateutil, openpyxl, html5lib, cffi, beautifulsoup4, pandas, curl-cffi, akshare
+
+Successfully installed akshare-1.20.37 beautifulsoup4-4.15.0 certifi-2026.10.23 cffi-2.1.1 charset-normalizer-3.5.2 colorama-0.4.6 curl-cffi-0.17.0 et-xmlfile-2.0.0 html5lib-1.1 idna-3.20 lxml-6.1.3 mini-racer-0.14.1 numpy-2.4.6 openpyxl-3.1.5 pandas-3.1.1 pycparser-3.12 python-dateutil-4.0.0 requests-2.34.2 six-1.17.0 soupsieve-4.1 tqdm-4.70.1 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 webencodings-0.6.1 xlrd-2.0.2
+No broken requirements found.
+Verified optional locked market installation, actual AKShare import/API, and packaged worker.
+No live market request was made by this packaging check.
+Package check artifacts: .\.tools\package-check-5b9e315ed8d445509377a7e37a8e962a

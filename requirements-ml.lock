@@ -1,0 +1,8 @@
+# Windows x64 / CPython 3.11; official PyPI wheel resolution, 2026-11-13.
+# Existing dependency versions constrained; native CPU LightGBM, no sklearn/GPU runtime.
+--only-binary :all:
+
+lightgbm==4.7.0 --hash=sha256:f42d1e5b32b6f170e606d7c689c6165671da98d7bf37f1addec2623efc8740c9
+narwhals==2.28.0 --hash=sha256:1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f
+numpy==2.4.6 --hash=sha256:1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147
+scipy==1.17.1 --hash=sha256:d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff

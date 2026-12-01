@@ -1,0 +1,39 @@
+{
+  "schema": "quantpilot.m6-artifact-evidence.v1",
+  "validation_date": "2026-11-14",
+  "wheel": {
+    "path": ".\\.tools\\package-check-fc1109bd844040eaab4f30787913cfad\\dist\\quantpilot-0.1.0-py3-none-any.whl",
+    "sha256": "e04165910439f125502250ec0cf5c38201925fe1828b540226951d59d71360c0"
+  },
+  "sdist": {
+    "path": ".\\.tools\\package-check-fc1109bd844040eaab4f30787913cfad\\dist\\quantpilot-0.1.0.tar.gz",
+    "sha256": "538ffa15effe348f2116d84ba7a39db8acab05e0a371f545d7521736a39ee3ad"
+  },
+  "wheel_current_source_files_matched": 54,
+  "sdist_current_code_files_matched": 101,
+  "note": "Final acceptance Markdown is completed after the build; no claim that sdist contains the final report text.",
+  "checks": {
+    "exit_code": 0,
+    "passed": 942,
+    "skipped": 0,
+    "seconds": 77.62,
+    "ruff_formatted_files": 127,
+    "mypy_strict_source_files": 54,
+    "pip_check": "passed",
+    "raw_log_sha256": "eed64a29c1bbec743f5865ba8bf58bae28687ac00182c60a622cb8e364fcc9e5"
+  },
+  "package": {
+    "exit_code": 0,
+    "market_ui_ml": true,
+    "minimal_without_ml": true,
+    "ui_http_port": 55335,
+    "raw_log_sha256": "1a0bd81ab18304d40f0cfb9176940b98c022b6a6cc69dfd094377fd03d62cf63"
+  },
+  "ml_only": {
+    "exit_code": 0,
+    "no_pandas_akshare_streamlit_sklearn": true,
+    "final_rebuilt_wheel_verified": true,
+    "raw_log_sha256": "b659944cefbcc49a7c1a39b3d453e3aaeca94e1a9a76e30c5ed7c78a7e1e1347"
+  },
+  "experiments_summary_sha256": "4a36ea960cadb8c927a75d246cf4e03f3c703cf7d8b6d2efcde7e00ba73bc465"
+}

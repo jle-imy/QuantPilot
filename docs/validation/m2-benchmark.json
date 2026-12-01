@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-12T05:16:18.350921+00:00",
+  "finished_at_utc": "2026-11-12T05:16:22.063962+00:00",
+  "python": "3.11.18 (main, Oct 26 2026, 14:08:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "quantpilot_version": "0.1.0",
+  "is_synthetic": true,
+  "method": {
+    "data": "Artificial consecutive calendar dates; not a trading calendar or market data.",
+    "decimal": "Exact Decimal text, including trailing zeros; round-trip equality checked.",
+    "memory": "tracemalloc peak per operation; input generation excluded; not process RSS.",
+    "timing": "perf_counter with tracemalloc; one codec run and five reads per case.",
+    "read_cache": "Repeated local reads may use operating-system file caches.",
+    "scope": "Single-machine baseline; no throughput or production performance guarantee.",
+    "cleanup": "Only this run's verified temporary directory is removed."
+  },
+  "cases": [
+    {
+      "row_count": 250,
+      "is_synthetic": true,
+      "provider": "synthetic-cache-benchmark",
+      "file_size_bytes": 36796,
+      "make_record_and_encode": {
+        "elapsed_seconds": 0.028210499993292615,
+        "peak_traced_bytes": 593802
+      },
+      "decode": {
+        "elapsed_seconds": 0.023532899998826906,
+        "peak_traced_bytes": 1109006
+      },
+      "cache_reads": [
+        {
+          "elapsed_seconds": 0.01756320000276901,
+          "peak_traced_bytes": 954379
+        },
+        {
+          "elapsed_seconds": 0.017053300005500205,
+          "peak_traced_bytes": 954467
+        },
+        {
+          "elapsed_seconds": 0.017443999997340143,
+          "peak_traced_bytes": 954467
+        },
+        {
+          "elapsed_seconds": 0.016542000012123026,
+          "peak_traced_bytes": 954467
+        },
+        {
+          "elapsed_seconds": 0.01998160000948701,
+          "peak_traced_bytes": 954289
+        }
+      ]
+    },
+    {
+      "row_count": 1000,
+      "is_synthetic": true,
+      "provider": "synthetic-cache-benchmark",
+      "file_size_bytes": 145087,
+      "make_record_and_encode": {
+        "elapsed_seconds": 0.10582329999306239,
+        "peak_traced_bytes": 2322948
+      },
+      "decode": {
+        "elapsed_seconds": 0.06533810000109952,
+        "peak_traced_bytes": 3632714
+      },
+      "cache_reads": [
+        {
+          "elapsed_seconds": 0.06594179999956395,
+          "peak_traced_bytes": 3779094
+        },
+        {
+          "elapsed_seconds": 0.06957659999898169,
+          "peak_traced_bytes": 3779158
+        },
+        {
+          "elapsed_seconds": 0.06429139999090694,
+          "peak_traced_bytes": 3779158
+        },
+        {
+          "elapsed_seconds": 0.06655219999083783,
+          "peak_traced_bytes": 3779158
+        },
+        {
+          "elapsed_seconds": 0.07490099999995437,
+          "peak_traced_bytes": 3782174
+        }
+      ]
+    },
+    {
+      "row_count": 5000,
+      "is_synthetic": true,
+      "provider": "synthetic-cache-benchmark",
+      "file_size_bytes": 729087,
+      "make_record_and_encode": {
+        "elapsed_seconds": 0.5263231999997515,
+        "peak_traced_bytes": 8829800
+      },
+      "decode": {
+        "elapsed_seconds": 0.35947229999874253,
+        "peak_traced_bytes": 15399578
+      },
+      "cache_reads": [
+        {
+          "elapsed_seconds": 0.36567750001267996,
+          "peak_traced_bytes": 16130278
+        },
+        {
+          "elapsed_seconds": 0.33359930000733584,
+          "peak_traced_bytes": 16128334
+        },
+        {
+          "elapsed_seconds": 0.3416269999870565,
+          "peak_traced_bytes": 16128310
+        },
+        {
+          "elapsed_seconds": 0.41571960000146646,
+          "peak_traced_bytes": 16130925
+        },
+        {
+          "elapsed_seconds": 0.3521794999978738,
+          "peak_traced_bytes": 16128334
+        }
+      ]
+    }
+  ]
+}

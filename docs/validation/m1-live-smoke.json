@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "version": {
+    "quantpilot": "0.1.0",
+    "akshare": "1.20.37"
+  },
+  "source": "akshare-eastmoney",
+  "checks": [
+    {
+      "name": "BJ_rejected",
+      "status": "passed"
+    },
+    {
+      "name": "QFQ_rejected",
+      "status": "passed"
+    }
+  ],
+  "requests": [
+    {
+      "request": {
+        "symbol": "600000.SH",
+        "start": "2024-01-02",
+        "end": "2024-01-05",
+        "adjustment": "none"
+      },
+      "status": "passed",
+      "rowcount": 4,
+      "datefirst": "2024-01-02",
+      "datelast": "2024-01-05",
+      "units": {
+        "prices": "CNY/share",
+        "volume": "shares",
+        "amount": "CNY"
+      },
+      "normalized_sha256": "505b5f0bad41b9b8f379eec2a9427d19297e8bfee4c95b2a4cf9b65498a2a325",
+      "is_synthetic": false
+    },
+    {
+      "request": {
+        "symbol": "000001.SZ",
+        "start": "2024-01-02",
+        "end": "2024-01-05",
+        "adjustment": "none"
+      },
+      "status": "passed",
+      "rowcount": 4,
+      "datefirst": "2024-01-02",
+      "datelast": "2024-01-05",
+      "units": {
+        "prices": "CNY/share",
+        "volume": "shares",
+        "amount": "CNY"
+      },
+      "normalized_sha256": "cf29a061ef8d74e8a4558fa3c01bd17031eb9a4880ea9a87d11481f716560f48",
+      "is_synthetic": false
+    },
+    {
+      "request": {
+        "symbol": "300750.SZ",
+        "start": "2024-01-02",
+        "end": "2024-01-05",
+        "adjustment": "none"
+      },
+      "status": "passed",
+      "rowcount": 4,
+      "datefirst": "2024-01-02",
+      "datelast": "2024-01-05",
+      "units": {
+        "prices": "CNY/share",
+        "volume": "shares",
+        "amount": "CNY"
+      },
+      "normalized_sha256": "8a7b32c8799e86ee5d27facb595018b658b9ffb3a246ee31d7d87300c242e7a8",
+      "is_synthetic": false
+    },
+    {
+      "request": {
+        "symbol": "688981.SH",
+        "start": "2024-01-02",
+        "end": "2024-01-05",
+        "adjustment": "none"
+      },
+      "status": "passed",
+      "rowcount": 4,
+      "datefirst": "2024-01-02",
+      "datelast": "2024-01-05",
+      "units": {
+        "prices": "CNY/share",
+        "volume": "shares",
+        "amount": "CNY"
+      },
+      "normalized_sha256": "664308996bab447aa5a61bd810ba6ca9a7febc7f03bd0d77fe838b6fe72afaa8",
+      "is_synthetic": false
+    },
+    {
+      "request": {
+        "symbol": "600000.SH",
+        "start": "2024-01-02",
+        "end": "2024-01-05",
+        "adjustment": "none"
+      },
+      "status": "passed",
+      "rowcount": 4,
+      "datefirst": "2024-01-02",
+      "datelast": "2024-01-05",
+      "units": {
+        "prices": "CNY/share",
+        "volume": "shares",
+        "amount": "CNY"
+      },
+      "normalized_sha256": "505b5f0bad41b9b8f379eec2a9427d19297e8bfee4c95b2a4cf9b65498a2a325",
+      "is_synthetic": false
+    }
+  ],
+  "observed_on_utc": "2026-11-11"
+}

@@ -1,0 +1,8 @@
+# Copy to quantpilot.toml for local overrides. Relative paths use this file's directory.
+[paths]
+cache_dir = "data/cache"
+log_dir = "logs"
+
+[logging]
+level = "INFO"
+to_file = false

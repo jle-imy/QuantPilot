@@ -1,0 +1,23 @@
+{
+  "scope": "Synthetic CPU 1 thread, 40 rounds, 2 validation folds plus test, includes audits and serialization; cold imports in first run; not a throughput guarantee",
+  "runs": [
+    {
+      "observations": 120,
+      "build_seconds": 0.004776,
+      "run_seconds": 1.066888,
+      "run_id": "1fa31aea80933bc059ca57a474d69883a55690e7a9955e5aa79415361ace0b07"
+    },
+    {
+      "observations": 360,
+      "build_seconds": 0.011989,
+      "run_seconds": 0.223035,
+      "run_id": "f1999334b08482c21b3c91f5bae813f4a1dabb6280f2156ed5533854ce7f2f31"
+    },
+    {
+      "observations": 1000,
+      "build_seconds": 0.037434,
+      "run_seconds": 0.54724,
+      "run_id": "28363b65a2594f9c635a163124d5a63553c08d4e4f2e85964a5ea2b7ceb435ef"
+    }
+  ]
+}

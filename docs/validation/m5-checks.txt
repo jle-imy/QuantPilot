@@ -1,0 +1,50 @@
+All checks passed!
+102 files already formatted
+Success: no issues found in 44 source files
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collected 826 items
+
+tests\test_akshare_normalization.py .................................... [  4%]
+..............................................                           [  9%]
+tests\test_akshare_provider.py ......................................... [ 14%]
+........................                                                 [ 17%]
+tests\test_analysis_view.py .........................                    [ 20%]
+tests\test_cache_cli.py .........                                        [ 21%]
+tests\test_cache_identity.py ..................                          [ 24%]
+tests\test_cache_safety.py .........                                     [ 25%]
+tests\test_cache_service.py .........................                    [ 28%]
+tests\test_cache_store.py .............................................. [ 33%]
+......                                                                   [ 34%]
+tests\test_cli.py ................                                       [ 36%]
+tests\test_config.py ....................................                [ 40%]
+tests\test_data_contracts.py ...................................         [ 45%]
+tests\test_data_quality.py ................................              [ 48%]
+tests\test_indicator_algorithms.py ..................................... [ 53%]
+........................................................................ [ 62%]
+..................                                                       [ 64%]
+tests\test_indicator_cli.py ..................                           [ 66%]
+tests\test_indicator_contracts.py ...................................... [ 71%]
+..........                                                               [ 72%]
+tests\test_indicator_reference.py ...................................... [ 76%]
+........                                                                 [ 77%]
+tests\test_logging.py .....                                              [ 78%]
+tests\test_market_cli.py ..........                                      [ 79%]
+tests\test_market_smoke.py ...................                           [ 81%]
+tests\test_path_boundaries.py ........                                   [ 82%]
+tests\test_research_audit.py .....                                       [ 83%]
+tests\test_research_contracts.py ................................        [ 87%]
+tests\test_research_dataset.py .........................                 [ 90%]
+tests\test_research_lightgbm.py .....                                    [ 91%]
+tests\test_research_models.py ....................                       [ 93%]
+tests\test_research_runner.py .....                                      [ 94%]
+tests\test_research_splits.py ............                               [ 95%]
+tests\test_ui_app.py ..................                                  [ 97%]
+tests\test_ui_charts.py ...................                              [100%]
+
+============================ 826 passed in 29.41s =============================
+No broken requirements found.

@@ -1,0 +1,28 @@
+{
+  "schema": "quantpilot.m7-artifacts.v1",
+  "baseline": "7aa6cb6",
+  "implementation_commit": "9229d8f",
+  "package_run": ".tools/package-check-0b48511e220a443d9ae4d120a761d121",
+  "wheel_sha256": "3db742c70b4473c5d77d6abd294636f3d5b6679cd64fbd41c3463665a3e88327",
+  "sdist_sha256": "eb5c81f4cad25b91fba12d59db9cceb34561bded40af16b7ea3892b2b03173f6",
+  "wheel_python_sources_match": 64,
+  "sdist_code_files_match": 119,
+  "py_typed_matches": true,
+  "full_check": {
+    "tests": 1069,
+    "original_tests": 942,
+    "new_tests": 127,
+    "seconds": 74.7,
+    "skipped": 0,
+    "ruff_format_files": 155,
+    "mypy_sources": 64
+  },
+  "logs": {
+    ".tools/m7-final-check.txt": "92a162dd1b9f293da58bf958137a0662738b3b71742ba1b2574486f5aa460559",
+    ".tools/m7-final-package.txt": "a2c422d69843ad83ab2256be119cc472b30820c4ef072a35ec2debc6ade2f49b",
+    ".tools/m7-integration-check.txt": "b6ef38fb22a4e287e7d589bbac6c1f745c06275677806587de165e76a777cfc0"
+  },
+  "experiments_sha256": "19195d2b9dec988336e5ed22901af5cac17b55c4feaff3c12a0297327ee15f01",
+  "independent_final_cross_review": "incomplete_agent_usage_limit",
+  "notes": "Artifact code byte-match; final acceptance documentation is updated after packaging."
+}

@@ -1,0 +1,80 @@
+{
+  "schema": "quantpilot.m9-artifacts.v1",
+  "acceptance_date": "2026-11-21",
+  "base_commit": "a466a5060a2d0433712c44bf1ecefbc337ed9314",
+  "implementation_commit": "640986ca689b65e8c2e687da3d510fcdb54b7f73",
+  "initial_implementation_commit": "522cd65edea08a679693d6721f835e5eba205563",
+  "scope": "Offline synthetic governance only",
+  "quality_gate": {
+    "exit_code": 0,
+    "tests": 1224,
+    "previous": 1128,
+    "new": 96,
+    "skipped": 0,
+    "seconds": 135.12,
+    "ruff_format_files": 206,
+    "mypy_strict_sources": 81,
+    "pip_check": true
+  },
+  "independent_review": {
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "initial_pytest_passed": 49,
+    "initial_pytest_seconds": 5.24,
+    "additional_counterexamples": 2,
+    "post_fix_replayed_scenarios": 7,
+    "final_m6_roots_verified": 75,
+    "m6_matches_original_engine": true,
+    "details": "docs/M9_FINAL_INDEPENDENT_REVIEW.md"
+  },
+  "package": {
+    "exit_code": 0,
+    "run": ".tools/package-check-ffa226f657f84cbe9bd789d59ee77726",
+    "wheel": "quantpilot-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "b8234bdcdf2229c31ba92919f8a8231747408bd5d7029e688b4b9254364e7f71",
+    "sdist": "quantpilot-0.1.0.tar.gz",
+    "sdist_sha256": "4f2fa87f7cde49cd6dcd1aedfc3fde6c27f9567faac6e27e4b1858bb193f4b84",
+    "wheel_python_sources_byte_matched": 81,
+    "py_typed_byte_matched": true,
+    "sdist_python_files_byte_matched": 151,
+    "sdist_powershell_files_byte_matched": 3,
+    "sdist_total_files_compared": 164,
+    "console_and_module_verified": true,
+    "market_ui_ml_locks_tested": true,
+    "ui_health_loopback_port": 64585,
+    "ui_service_stopped": true
+  },
+  "baseline": {
+    "m8_frozen_inputs_matched": 73,
+    "m8_sealed_scenarios": 10,
+    "unchanged_original_test_tree_files": 50,
+    "m8_artifact_index": "docs/validation/m8-artifacts.json"
+  },
+  "logs_sha256": {
+    ".tools/m9-backtest-roots-green.txt": "32fb79f8c8a5110c345aa6688cff2e5f4db9c1547056a713de3aa40d232e59cc",
+    ".tools/m9-backtest-roots-red.txt": "4112939d9e0864d74ca2c52db5b7c8a2b4cab05ab81d3c34043b6198278f8036",
+    ".tools/m9-final-check-approved.txt": "0b6769405f343d8f12032f4866947a74be1427d7c422d17511448641e2f9db9b",
+    ".tools/m9-final-check.txt": "dd4d010668680a6a4b7597af3d64aecfee34336d4f0ac0a74f06514b85519b70",
+    ".tools/m9-final-package.txt": "bfc9d7d69a713813287e03f02d8972c16c8c5671c743fd72064f42f4c61f5dd7",
+    ".tools/m9-incremental-cli-cache.txt": "498773bd62435ba6ef9a8c143d261b4f8fc43801598b108a319b0a6ede01f634",
+    ".tools/m9-incremental-core.txt": "7f10983b481901125a9a5e4416ad32cd50c3eb015d87e360bd9dbc5072de8e23",
+    ".tools/m9-incremental-fixes.txt": "6c6e5800272b9fe450d49855090615da1f245ff4ab86246da4e6cc9e13c7914c",
+    ".tools/m9-integration-check.txt": "379bf903931c392c5104c5c707c537e91b8c1f2c94c70625f45e12b13b120777",
+    ".tools/m9-prediction-scope-after.txt": "cc4c6055de3b33baf97db2c23a1acc4e2c51dbf04ea5bbcc29deb9bd39833e78",
+    ".tools/m9-prediction-scope-before.txt": "5acd2b55c4c8c80d5da3cf41c22a933cd2ac6a793937c6cf9107356d84f3ac43",
+    ".tools/m9-release-check.txt": "53364e9aba597e043b938b5abcd872d727f7592cabc17db898d42a84d099a5ed",
+    ".tools/m9-release-package.txt": "ca30e3042e35e416a094fc191c551fc6bbc07a77fd138bc7639ee191b608d6ee",
+    ".tools/m9-review-green.txt": "86fe05ed3c30743f2adcff802cceee8b9e0b2aa1d80a2c2739d143be401da1a3",
+    ".tools/m9-review-red.txt": "0c3360e7bdb6b39b57d21d3792c761b050347761f2627f05c5151065d4ddb9fa",
+    ".tools/m9-reviewed-check.txt": "228e765dfa3b0dced442a2d1e3dfe8da2c0feff467150e75680ca96be656263c",
+    ".tools/m9-reviewed-package.txt": "d95a0322a1a9b18c7f7ca855fb379bed88d80b91971f28c184d7f9bf287de0b8",
+    ".tools/m9-ui-approved.txt": "b4604e9017fdda19dfea1ff37ddb253fc025f67c998225089ff5c57182d5a91c",
+    ".tools/m9-ui-recovery.txt": "78971a0566b178ce2090dee47772549bfbe23f80b9b8d3d4ce5f1ae14f708b5d"
+  },
+  "tested_manifest_sha256": "0b7929b0b3474a4b96e800ab6412d8eae417d8e7a0dbcc3ce7c7c762fdbe77d0",
+  "limitations": [
+    "Official documentation review confers no real data access or historical receipt evidence.",
+    "The November 15 cross-review was interrupted. The November 21 review is separately scoped.",
+    "Final acceptance documentation was completed after the package build. M10 was not executed."
+  ]
+}

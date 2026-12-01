@@ -1,0 +1,68 @@
+{
+  "schema": "quantpilot.m8-artifacts.v1",
+  "baseline": "607cc4f",
+  "acceptance_date": "2026-11-15",
+  "package": {
+    "wheel_python_sources_match": 71,
+    "py_typed_matches": true,
+    "metadata_locks_scripts_match": true,
+    "frozen_protocol_inputs_match": 73,
+    "wheel_sha256": "c1c2b4020a1b19290dfa84c011efd209f40956d1bf36a0472766de5951e2fffa",
+    "sdist_sha256": "89ad9d4411f703c74478b58734e930f4dbb3f572dc353511a9e271a015b5b60c",
+    "package_run": ".tools/package-check-ab2d77086cde40f3a7cfcefd7abb73f7",
+    "sdist_python_files_match": 131,
+    "sdist_powershell_files_match": 3
+  },
+  "full_check": {
+    "tests": 1128,
+    "original_tests": 1069,
+    "new_tests": 59,
+    "seconds": 89.4,
+    "skipped": 0,
+    "ruff_format_files": 176,
+    "mypy_sources": 71,
+    "exit_code": 0
+  },
+  "package_completion": {
+    "all_checked_steps_reached_success_marker": true,
+    "parent_exit_code": "unavailable after session expiry; terminal marker and artifacts verified",
+    "ui_health_port": 55003,
+    "ui_service_stopped": true
+  },
+  "experiment_completion": {
+    "scenarios": 10,
+    "status": "complete",
+    "parent_exit_code": "unavailable after session expiry; manifest/files verified",
+    "total_seconds": 1563.7716579000044
+  },
+  "logs": {
+    ".tools/m8-final-check.txt": "043c3b74282b571b7d34fa80b2a11b34fedf89c1e9768d39d1467056dfa718c4",
+    ".tools/m8-final-package.txt": "8151a87e68445663ea1fce8228eb885bae6af1cf6629a8a494702c7f9bbeb6a5",
+    ".tools/m8-integration-check.txt": "aa16d002f55f50d1c56dad101f54ea416ca53c810520ed014373d36ae8ff27a3",
+    ".tools/m8-experiments-log.txt": "8c9e7c11cbb3f936b1dc0c5b08da977104471f3442c5271d7fa4b30bfa3b1f8b",
+    ".tools/m8-independent-results-root-check.txt": "05abd0e7c13c340152af4afee1878b739a887ace18b80bd8e235e1fa971fe013"
+  },
+  "experiments_sha256": "eda12ad43b362253ac2d76de0bf73686ce1220fcec1bbb8ff920279bd49598f4",
+  "notes": "Code and frozen protocol byte-identical. Acceptance documentation updated after packaging; no additional full run or native retraining.",
+  "implementation_commit": "a1a9ecc5f186ca9ccf3cd5c0858eec64646ebe56",
+  "independent_results_review": {
+    "scenarios": 10,
+    "folds": 40,
+    "rows": 1910,
+    "prediction_values": 9550,
+    "numeric_checks": 1920,
+    "max_abs_difference": "1.439092195330535721017329299230627593426059352099469374469E-35",
+    "tolerance": "1E-30",
+    "independent_exit_code": 0,
+    "root_recheck_exit_code": 0,
+    "script_sha256": "fef96dda6abd3869590e0c32835c76a65c62825ad449c01990d7d53ab82cbfc6"
+  },
+  "independent_pytest_status": "final stdout/exit unavailable; preserved as unverified; not substituted by result-math review",
+  "tool_incident": {
+    "error": "aborted before dispatch",
+    "operation": "read-only staged-diff inspection",
+    "recovery": "one read-only status/process probe succeeded; staged files and original HEAD intact; no residual relevant processes; normal tool channel resumed",
+    "root_cause": "unverified",
+    "repeated_full_tests_or_experiments": false
+  }
+}

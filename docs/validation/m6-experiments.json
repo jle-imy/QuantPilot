@@ -1,0 +1,670 @@
+{
+  "backtest_disclaimer": "Synthetic Backtest Only — Not Real Trading Evidence",
+  "disclaimer": "Synthetic Research Only — Not Real Market Evidence",
+  "scenarios": [
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "-4399.93",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "90e684b896d87361ee2128bf8cc2f133e41d19a6f4fdfaa380c1fbfc7449a232",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "c24042b8f15698471ed7fc64865b3b2701fecbd069be8118f1b2ea968be8762e",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "4399.93",
+          "input_hash": "90e684b896d87361ee2128bf8cc2f133e41d19a6f4fdfaa380c1fbfc7449a232",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "25.05",
+            "fills": 1,
+            "final_equity": "104399.93",
+            "final_exposure": "0.2823277755071291714467624643043343",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.0005007",
+            "max_exposure": "0.2823277755071291714467624643043343",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "25.02",
+            "total_return": "0.0439993",
+            "turnover": "0.2505002",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "4399.93"
+          },
+          "research_run_id": null,
+          "run_id": "8e914cf8925019b31b9e0f04d54d81e6808ca5e41ecb5e1fc6d2b6c51a7139bc",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "up"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "4499.98",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "9b1392df228b372741b5787783e6143d38d4fc82a3110cf73b1e278175d3031e",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "b61effadc17df028fd8f796562f6d73468b6b97d1705299edcae47af6eaebfab",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "-4499.98",
+          "input_hash": "9b1392df228b372741b5787783e6143d38d4fc82a3110cf73b1e278175d3031e",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "25.00",
+            "fills": 1,
+            "final_equity": "95500.02",
+            "final_exposure": "0.2149214209588647206566030038527741",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.0449998",
+            "max_exposure": "0.2498748874687568846909685460793304",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "24.98",
+            "total_return": "-0.0449998",
+            "turnover": "0.2499998",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "-4499.98"
+          },
+          "research_run_id": null,
+          "run_id": "ed1713e8d65175f7b369267adab2ccf24471ad95257e68afc661403e2b39ce76",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "down"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "-754.32",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "ddc1e4dba007619072dc71d09853bce415fe452a35c1153e8f2c1c814c28e0cb",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "754.32",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "24.99",
+            "fills": 1,
+            "final_equity": "100754.32",
+            "final_exposure": "0.2557330544238698648355723109440866",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.01998473687309828434075108653940017",
+            "max_exposure": "0.2590930612054550462972294381533118",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "24.95",
+            "total_return": "0.0075432",
+            "turnover": "0.249869",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "754.32"
+          },
+          "research_run_id": null,
+          "run_id": "db252a0e0a8c8ed4da8a95776f3b46b87a30ae48dd891a89ca67c9307c321672",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "noise"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "470.03",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "59b54f741b4af1a503436ad6c58f811fe7fcf83f328f7ca911e278be05dfb8b9",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "-470.03",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "1249.34",
+            "fills": 1,
+            "final_equity": "99529.97",
+            "final_exposure": "0.2588789085337813323966640399871516",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.0203579",
+            "max_exposure": "0.2622656830310453700480132945429146",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "24.95",
+            "total_return": "-0.0047003",
+            "turnover": "0.249869",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "-470.03"
+          },
+          "research_run_id": null,
+          "run_id": "ba6d3223560251365cd994a285ebd8981924fa0c0453660f81b7fa8b46ff1c42",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "high_cost"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "470.05",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "cb691c6087cc27dd0791884d5d4fd61e2aa3ba72f533ebf04d519237f63c91dc",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "-470.05",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "26.21",
+            "fills": 1,
+            "final_equity": "99529.95",
+            "final_exposure": "0.2588789605540844740703677636731456",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.0203581",
+            "max_exposure": "0.2622657354910699774880441802008604",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "1248.10",
+            "total_return": "-0.0047005",
+            "turnover": "0.2621005",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "-470.05"
+          },
+          "research_run_id": null,
+          "run_id": "73cdfd22a7f07c66fa2e0ce167335174addc60430ad2edd8d8feb5ce7e138936",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "slippage"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "-30.05",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "8b8d3dcf97e095de333466900029f7e3c442f99d8170f1c3ed78737c46de364c",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "30.05",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "1.00",
+            "fills": 1,
+            "final_equity": "100030.05",
+            "final_exposure": "0.01026231617398971609031486038445447",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.0008055112602657957269821584103511645",
+            "max_exposure": "0.01044246046857786432267787565720783",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0.99",
+            "total_return": "0.0003005",
+            "turnover": "0.0099549",
+            "unfilled_orders": 1,
+            "unrealized_pnl": "30.05"
+          },
+          "research_run_id": null,
+          "run_id": "54df64906a514502334add57427f4e51e6f21a4b5fd95ad5997741bac9c50d9e",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "partial"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "0f49742d86e00638052fa9f1bb210bf8bff805813bcd2c1bdec7c68ce7ce5eec",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "82215e9c464c9366e5d86692bc349dd8225e9f3ef6cc62b56e6abb168e21dd80",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 1,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "69a18866127b28ce60fb9799782e8e11f2b22faa45d6b2892df5412d84126810",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "no_fill"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "-5036.14",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "9fe900cebacfa1910253699284407fcc1fcfbff9828ed4e42ebf2fccbe7d35e7",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "4f36a8218865bfff472b26ab36b1966bf997dfd409de42e6bd493c62f284c927",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "5036.14",
+          "input_hash": "9fe900cebacfa1910253699284407fcc1fcfbff9828ed4e42ebf2fccbe7d35e7",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "50.00",
+            "fills": 2,
+            "final_equity": "105036.14",
+            "final_exposure": "0.5244512983816808195731488228718230",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.02197843538452856924900045770990388",
+            "max_exposure": "0.5254769996498300735356845575062429",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "49.93",
+            "total_return": "0.0503614",
+            "turnover": "0.500002",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "5036.14"
+          },
+          "research_run_id": null,
+          "run_id": "537c5bd48c4c725ad4ec0238960ec173586ae7e19452d5b75e65db34aa2124ec",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "multi"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "-1885.42",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "96aa8848925b870e8954d330f95dd61ec2d8e4f5459cc723fb038ace6dafb2a0",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "ad0ca76997ef078c6f9db3fc39b8c70fd403b4f762c24cc82e9f11e54a58c2f3",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "1885.42",
+          "input_hash": "96aa8848925b870e8954d330f95dd61ec2d8e4f5459cc723fb038ace6dafb2a0",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "25.02",
+            "fills": 1,
+            "final_equity": "101885.42",
+            "final_exposure": "0.2643659907374381928248418664809940",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.02061804993567498875587814433135348",
+            "max_exposure": "0.2646150036224518229606145687712471",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "25.00",
+            "total_return": "0.0188542",
+            "turnover": "0.250246",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "1885.42"
+          },
+          "research_run_id": null,
+          "run_id": "d5c5a2dfea4d0fe742ab17aa1a2d8c82d1b3624365f85c5a7bd5c79e235b2a93",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "3065.62",
+          "equity_delta_vs_zero": "4951.04",
+          "input_hash": "96aa8848925b870e8954d330f95dd61ec2d8e4f5459cc723fb038ace6dafb2a0",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "358.75",
+            "fills": 56,
+            "final_equity": "104951.04",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.004708755280182095008868147514092550",
+            "max_exposure": "0.2507910825163593952401210284550708",
+            "realized_pnl": "4951.04",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "208.71",
+            "total_return": "0.0495104",
+            "turnover": "2.0871511",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": "767e1ccf9b0b33c75e5536e839244292745a68884194bae60cf0e70ab0a9fe1d",
+          "run_id": "657c71685d6ac960ab97084d42e9702d584baa9c6f71a77de795cea61fee3c44",
+          "strategy_json": "{\"kind\":\"prediction\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "prediction"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "50.02",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "53f05e8b8185d2c10d1780e54d5d8daf4d7e58019d2f0894c3e044452e151dba",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "ac9a81f211418a22b1eb7c204e0db0036cfddfb16b51db6c3ce897b64e160485",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "-50.02",
+          "input_hash": "53f05e8b8185d2c10d1780e54d5d8daf4d7e58019d2f0894c3e044452e151dba",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "25.02",
+            "fills": 1,
+            "final_equity": "99949.98",
+            "final_exposure": "0.2501251125813131728490590993615006",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.0005002",
+            "max_exposure": "0.2501251125813131728490590993615006",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "25.00",
+            "total_return": "-0.0005002",
+            "turnover": "0.25025",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "-50.02"
+          },
+          "research_run_id": null,
+          "run_id": "f0d1670f3193c5f29964f564f7f575586f6a1e236817dc5cf00c123a9359bb9e",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "flat"
+    },
+    {
+      "comparison": [
+        {
+          "equity_delta_vs_hold": "-17777.53",
+          "equity_delta_vs_zero": "0.00",
+          "input_hash": "db6c8c22de1110d9491007dd3aab817f21badb33fcccf4f3e967ad364b747cca",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "0",
+            "fills": 0,
+            "final_equity": "100000.00",
+            "final_exposure": "0",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0",
+            "max_exposure": "0",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "0",
+            "total_return": "0",
+            "turnover": "0E+2",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "0.00"
+          },
+          "research_run_id": null,
+          "run_id": "0d793fa97e8460ded08b006c05636143cca8fdd01382e13cf06c6bb9acc65d05",
+          "strategy_json": "{\"kind\":\"zero\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        },
+        {
+          "equity_delta_vs_hold": "0.00",
+          "equity_delta_vs_zero": "17777.53",
+          "input_hash": "db6c8c22de1110d9491007dd3aab817f21badb33fcccf4f3e967ad364b747cca",
+          "metrics": {
+            "annualized_return": null,
+            "cumulative_fees": "24.95",
+            "fills": 1,
+            "final_equity": "117777.53",
+            "final_exposure": "0.3629919900680545771336858567164721",
+            "initial_cash": "100000.00",
+            "max_drawdown": "0.5831226415742025842366550543799736",
+            "max_exposure": "0.7289032839007165748078299646139020",
+            "realized_pnl": "0",
+            "rejected_orders": 0,
+            "sharpe": null,
+            "slippage_cost": "24.92",
+            "total_return": "0.1777753",
+            "turnover": "0.2494982",
+            "unfilled_orders": 0,
+            "unrealized_pnl": "17777.53"
+          },
+          "research_run_id": null,
+          "run_id": "cf9f0672d142f0d7f68c40a1f01c95792ac609a22ee46075f8c28e440994dd4f",
+          "strategy_json": "{\"kind\":\"hold\",\"target_weight\":\"0.25\",\"threshold\":\"0.005\",\"version\":\"synthetic-strategy-v1\"}"
+        }
+      ],
+      "exact_replay": true,
+      "scenario": "extreme"
+    }
+  ]
+}

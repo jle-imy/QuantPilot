@@ -1,0 +1,15 @@
+Looking in links: .tools/m5-wheelhouse
+Processing .\.tools\m5-wheelhouse\lightgbm-4.7.0-py3-none-win_amd64.whl (from -r requirements-ml.lock (line 5))
+Processing .\.tools\m5-wheelhouse\narwhals-2.28.0-py3-none-any.whl (from -r requirements-ml.lock (line 6))
+Processing .\.tools\m5-wheelhouse\numpy-2.4.6-cp311-cp311-win_amd64.whl (from -r requirements-ml.lock (line 7))
+Processing .\.tools\m5-wheelhouse\scipy-1.17.1-cp311-cp311-win_amd64.whl (from -r requirements-ml.lock (line 8))
+Installing collected packages: numpy, narwhals, scipy, lightgbm
+
+Successfully installed lightgbm-4.7.0 narwhals-2.28.0 numpy-2.4.6 scipy-1.17.1
+Processing .\.tools\package-check-afcea8aba40840188ecb05cacec798d6\dist\quantpilot-0.1.0-py3-none-any.whl
+Installing collected packages: quantpilot
+Successfully installed quantpilot-0.1.0
+Installed actual CPU LightGBM run and exact same-environment replay passed.
+Installed research API/CLI verified from .\.tools\m5-ml-only-d009e0395c4740b297c4e973046495c9\Lib\site-packages\quantpilot\research\dataset.py; without_ml=False.
+No broken requirements found.
+ML-only environment: .\.tools\m5-ml-only-d009e0395c4740b297c4e973046495c9

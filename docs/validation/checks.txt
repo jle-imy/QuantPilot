@@ -1,0 +1,17 @@
+All checks passed!
+24 files already formatted
+Success: no issues found in 10 source files
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+collected 92 items
+
+tests\test_cli.py ................                                       [ 17%]
+tests\test_config.py ....................................                [ 56%]
+tests\test_data_contracts.py ...................................         [ 94%]
+tests\test_logging.py .....                                              [100%]
+
+============================= 92 passed in 5.58s ==============================
+No broken requirements found.

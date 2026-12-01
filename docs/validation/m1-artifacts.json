@@ -1,0 +1,13 @@
+{
+  "run_directory": ".tools\\package-check-0fe2f767defd4f70b3595e82b505e511",
+  "artifacts": {
+    "quantpilot-0.1.0-py3-none-any.whl": {
+      "sha256": "eb5856c3b3fc2a752be14ae8f4313740bfe91b4e3913b2f83e4bba01b3a1d61a",
+      "size_bytes": 22946
+    },
+    "quantpilot-0.1.0.tar.gz": {
+      "sha256": "5700d459372d3ac20f4ab721fbe3b30222f82da175e51f0f2cda09015372ef5e",
+      "size_bytes": 81869
+    }
+  }
+}

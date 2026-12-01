@@ -1,0 +1,19 @@
+All checks passed!
+27 files already formatted
+Success: no issues found in 11 source files
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+collected 100 items
+
+tests\test_cli.py ................                                       [ 16%]
+tests\test_config.py ....................................                [ 52%]
+tests\test_data_contracts.py ...................................         [ 87%]
+tests\test_logging.py .....                                              [ 92%]
+tests\test_path_boundaries.py ........                                   [100%]
+
+============================= 100 passed in 5.44s =============================
+No broken requirements found.
+Gate exit: 0; caller PYTEST_ADDOPTS=--collect-only was restored; all 100 tests executed.

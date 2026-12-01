@@ -1,0 +1,301 @@
+### Result
+{
+  before: [
+    [
+      {
+        name: 'OHLC · CNY/share',
+        count: 120,
+        firstDefined: undefined,
+        first: undefined
+      },
+      {
+        name: 'Volume · shares',
+        count: 120,
+        firstDefined: 0,
+        first: [
+          100000,
+          117231,
+          134462,
+          151693,
+          168924,
+          186155,
+          203386,
+          220617
+        ]
+      },
+      {
+        name: 'ma.ma',
+        count: 120,
+        firstDefined: 4,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          20.57,
+          20.83,
+          21.09,
+          21.28
+        ]
+      },
+      {
+        name: 'ema.ema',
+        count: 120,
+        firstDefined: 0,
+        first: [
+          20.05,
+          20.09,
+          20.163846153846155,
+          20.266331360946747,
+          20.393049613108786,
+          20.540272749553587,
+          20.704846172699188,
+          20.83025445382239
+        ]
+      }
+    ],
+    [
+      {
+        name: 'macd.dif',
+        count: 120,
+        firstDefined: 0,
+        first: [
+          0,
+          0.02074074074074074,
+          0.057494987865358234,
+          0.10637657763119407,
+          0.1642025915203111,
+          0.22837735919388927,
+          0.29679488532909853,
+          0.339836595146381
+        ]
+      },
+      {
+        name: 'macd.signal',
+        count: 120,
+        firstDefined: 0,
+        first: [
+          0,
+          0.004148148148148148,
+          0.014817516091590165,
+          0.033129328399510945,
+          0.05934398102367098,
+          0.09315065665771464,
+          0.13387950239199142,
+          0.17507092094286933
+        ]
+      },
+      {
+        name: 'macd.histogram',
+        count: 120,
+        firstDefined: 0,
+        first: [
+          0,
+          0.016592592592592593,
+          0.04267747177376807,
+          0.07324724923168312,
+          0.10485861049664012,
+          0.13522670253617464,
+          0.1629153829371071,
+          0.16476567420351165
+        ]
+      }
+    ],
+    [
+      {
+        name: 'rsi.rsi',
+        count: 120,
+        firstDefined: 14,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  ],
+  after: [
+    [
+      {
+        name: 'OHLC · CNY/share',
+        count: 120,
+        firstDefined: undefined,
+        first: undefined
+      },
+      {
+        name: 'Volume · shares',
+        count: 120,
+        firstDefined: 0,
+        first: [
+          100000,
+          117231,
+          134462,
+          151693,
+          168924,
+          186155,
+          203386,
+          220617
+        ]
+      },
+      {
+        name: 'ma.ma',
+        count: 120,
+        firstDefined: 6,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          20.83,
+          21.04
+        ]
+      },
+      {
+        name: 'ema.ema',
+        count: 120,
+        firstDefined: 11,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    [
+      {
+        name: 'macd.dif',
+        count: 120,
+        firstDefined: 25,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        name: 'macd.signal',
+        count: 120,
+        firstDefined: 33,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        name: 'macd.histogram',
+        count: 120,
+        firstDefined: 33,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    [
+      {
+        name: 'rsi.rsi',
+        count: 120,
+        firstDefined: 14,
+        first: [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  ],
+  crop: [
+    [
+      {
+        name: 'OHLC · CNY/share',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      },
+      {
+        name: 'Volume · shares',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      },
+      {
+        name: 'ma.ma',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      },
+      {
+        name: 'ema.ema',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      }
+    ],
+    [
+      {
+        name: 'macd.dif',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      },
+      {
+        name: 'macd.signal',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      },
+      {
+        name: 'macd.histogram',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      }
+    ],
+    [
+      {
+        name: 'rsi.rsi',
+        count: 29,
+        firstDate: '2024-07-01',
+        same: true
+      }
+    ]
+  ]
+}
+### Ran Playwright code
+```js
+await page.evaluate('() => ({before:window.m4Before.map(p=>p.map(t=>({name:t.name,count:t.x.length,firstDefined:t.y?.findIndex(x=>x!==null),first:t.y?.slice(0,8)}))),after:window.m4After.map(p=>p.map(t=>({name:t.name,count:t.x.length,firstDefined:t.y?.findIndex(x=>x!==null),first:t.y?.slice(0,8)}))),crop:window.m4CropProof})');
+```

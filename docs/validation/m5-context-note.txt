@@ -1,0 +1,11 @@
+Authored diagnostic note, not a verbatim terminal transcript. 2026-11-13.
+First complete gate: 825 passed, 1 failed, 28.27 seconds.
+Failure: new test_research_dataset.py test_ambient_decimal_context_and_input_immutability,
+comparing the Decimal context flags mapping directly with its saved dict snapshot.
+Targeted 33-test and 62-test reproductions passed. A standalone enumeration of all
+512 initial Decimal signal-flag combinations preserved each snapshot.
+Kept the same invariant, compared an immediate flags.copy() snapshot and added per-signal
+diagnostics. Final complete check.ps1: 826 passed, 29.41 seconds, no skipped tests.
+The first gate overlapped the final editable package metadata install; the final gate ran
+after that install. No causal relationship is established. Initial discrepancy root cause
+remains unverified; no production numerical change, test deletion or skip was used.

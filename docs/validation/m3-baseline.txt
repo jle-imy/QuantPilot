@@ -1,0 +1,31 @@
+All checks passed!
+57 files already formatted
+Success: no issues found in 23 source files
+============================= test session starts =============================
+platform win32 -- Python 3.11.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: .
+configfile: pyproject.toml
+testpaths: tests
+collected 421 items
+
+tests\test_akshare_normalization.py .................................... [  8%]
+..............................................                           [ 19%]
+tests\test_akshare_provider.py ......................................... [ 29%]
+........................                                                 [ 34%]
+tests\test_cache_cli.py .........                                        [ 37%]
+tests\test_cache_identity.py ..................                          [ 41%]
+tests\test_cache_safety.py .........                                     [ 43%]
+tests\test_cache_service.py .........................                    [ 49%]
+tests\test_cache_store.py .............................................. [ 60%]
+......                                                                   [ 61%]
+tests\test_cli.py ................                                       [ 65%]
+tests\test_config.py ....................................                [ 74%]
+tests\test_data_contracts.py ...................................         [ 82%]
+tests\test_data_quality.py ................................              [ 90%]
+tests\test_logging.py .....                                              [ 91%]
+tests\test_market_cli.py ..........                                      [ 93%]
+tests\test_market_smoke.py ...................                           [ 98%]
+tests\test_path_boundaries.py ........                                   [100%]
+
+============================ 421 passed in 21.89s =============================
+No broken requirements found.
